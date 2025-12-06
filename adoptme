@@ -1,0 +1,2 @@
+script_key="OQtPcefIXokLTHbLAYDWspsTmCNlftGG"
+loadstring(game:HttpGet("https://zekehub.com/scripts/AdoptMe/EventFarm.lua"))()
